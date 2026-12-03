@@ -12,6 +12,7 @@ All notable changes to this project are documented here. The format is based on
 - `setupViewports` builds and sorts its `MediaQueryList` objects once per setup instead of on every `change` event.
 - The `exports` map now nests `types` under the `import` and `require` conditions.
 - README and JSDoc describe the hydration mismatch that `useViewport()`, `useMediaQuery()` and `$currentViewport` can cause in SSR apps, and how to avoid it with a mounted flag or `<ClientOnly>`.
+- Tooling: the library is now type-checked with TypeScript 7 and linted with oxlint (ESLint and `vite-plugin-dts` are gone). Declarations are emitted by `tsc` as one file per module (`dist/index.d.ts` re-exports from `dist/core.d.ts`, `dist/plugin.d.ts`, ...) instead of a single bundled file, and the `.d.cts` twins are derived by `scripts/emit-cts-types.mjs`. The demo type-check still runs vue-tsc on TypeScript 6. The published declarations declare the same API, including the `$currentViewport` augmentation.
 
 ### Fixed
 

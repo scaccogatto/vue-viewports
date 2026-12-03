@@ -1,5 +1,5 @@
 import { ref, readonly, type DeepReadonly, type Ref } from 'vue'
-import type { ViewportConfig, ViewportConfigList, ViewportMatch, ViewportRangeRule, ViewportRule } from './types'
+import type { ViewportConfig, ViewportConfigList, ViewportMatch, ViewportRangeRule, ViewportRule } from './types.js'
 
 /**
  * Sensible default breakpoints, ordered from smallest to largest.

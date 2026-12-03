@@ -1,6 +1,6 @@
 import type { App, InjectionKey, Plugin } from 'vue'
-import { currentViewportValue, defaultViewports, setupViewports, viewportRef } from './core'
-import type { ViewportConfigList, ViewportMatch } from './types'
+import { currentViewportValue, defaultViewports, setupViewports, viewportRef } from './core.js'
+import type { ViewportConfigList, ViewportMatch } from './types.js'
 
 /** Inject key for the readonly current-viewport ref. */
 export const viewportInjectionKey: InjectionKey<ReturnType<typeof viewportRef>> =

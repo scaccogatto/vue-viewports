@@ -8,8 +8,8 @@ import {
   type DeepReadonly,
   type Ref,
 } from 'vue'
-import { ensureViewports, viewportRef } from './core'
-import type { ViewportMatch } from './types'
+import { ensureViewports, viewportRef } from './core.js'
+import type { ViewportMatch } from './types.js'
 
 /**
  * Reactive access to the current viewport from any component.

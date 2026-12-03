@@ -1,6 +1,6 @@
-export { VueViewports, VueViewports as default, viewportInjectionKey } from './plugin'
-export { useViewport, useMediaQuery } from './composable'
-export { defaultViewports, setupViewports, toMediaQuery, computeMatch } from './core'
+export { VueViewports, VueViewports as default, viewportInjectionKey } from './plugin.js'
+export { useViewport, useMediaQuery } from './composable.js'
+export { defaultViewports, setupViewports, toMediaQuery, computeMatch } from './core.js'
 export type {
   ViewportConfig,
   ViewportConfigList,
@@ -8,4 +8,4 @@ export type {
   ViewportOrientation,
   ViewportRangeRule,
   ViewportRule,
-} from './types'
+} from './types.js'
