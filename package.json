@@ -71,23 +71,27 @@
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
     "@eslint/js": "^10.0.1",
-    "@microsoft/api-extractor": "^7.59.4",
+    "@microsoft/api-extractor": "^7.60.2",
     "@types/node": "^26.6.5",
-    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vitest/coverage-v8": "^5.0.4",
     "@vue/test-utils": "^2.5.1",
-    "eslint": "^10.12.0",
+    "eslint": "^10.16.0",
     "jsdom": "^31.0.1",
     "publint": "^0.3.25",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.71.2",
-    "vite": "^8.3.4",
+    "vite": "^8.4.1",
     "vite-plugin-dts": "^5.1.2",
     "vitest": "^5.0.4",
-    "vue": "^3.5.44",
+    "vue": "^3.5.47",
     "vue-tsc": "^3.3.13"
   },
   "engines": {
     "node": ">=24"
+  },
+  "overrides": {
+    "minimatch": "^11.0.10",
+    "glob": "^14.0.6"
   }
 }
